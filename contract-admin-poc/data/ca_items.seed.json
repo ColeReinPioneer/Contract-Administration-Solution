@@ -1,0 +1,213 @@
+[
+  {
+    "ca_tracker_ref": "4",
+    "agreement_section": "4.2",
+    "section_title": "Letter of Credit",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Letter of Credit",
+    "duties_responsibilities": "Company shall reimburse Contractor for its actual costs of the LOCs (does not count towards the Cost Cap)",
+    "supporting_documents": ["NA"],
+    "category": "Financial",
+    "frequency": "Quarterly",
+    "deliverable": "Invoice for LOC actual costs",
+    "actions_notes": "Reimbursement rate as of Effective Date is 0.95% of the value of the LOC - maximum reimbursement shall not exceed 1.5% of the LOC value (Action determine how costs will be spread across Pathway Groups) - Action for Work Order (creation by Raymond) by LOC by Group. 6/13 Raymond and Aaron meeting to align Lines of Credits with Groups. Meeting this week. 7/6 Letter of Credit was received by Xcel Credit and Risk (Aaron Poole). Letter on file. Lines of credit have been created and accounted for.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Brandon Dittel"],
+    "raci_accountable": ["Nathan Ball"],
+    "raci_consult": [],
+    "raci_inform": ["Heather Brickey", "Aaron Poole"],
+    "compliance_tracking": "Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §4.2 Letter of Credit: Company shall reimburse Contractor for its actual costs of the Letters of Credit. The reimbursement rate as of the Effective Date is 0.95% of the value of the LOC. The maximum reimbursement shall not exceed 1.5% of the LOC value. Such costs do not count towards the Cost Cap.",
+      "key_terms": ["Letter of Credit", "LOC", "Reimbursement", "0.95%", "1.5%", "Cost Cap"],
+      "dates_extracted": ["Effective Date"],
+      "amounts": ["0.95%", "1.5%"],
+      "parties": ["Company", "Contractor"],
+      "conditions": ["Does not count towards Cost Cap", "Maximum 1.5% of LOC value"]
+    },
+    "source": {
+      "contract_id": "contract-001",
+      "section_locator": "SOW §4.2",
+      "page_refs": [{"page": 7, "section": "4.2"}],
+      "paragraph_refs": ["Para 1", "Para 2"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.93,
+          "deliverable": 0.88,
+          "category": 0.99
+        },
+        "overall_confidence": 0.93
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "5",
+    "agreement_section": "10.1",
+    "section_title": "Reporting and Billing",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Reporting and Billing",
+    "duties_responsibilities": "Contractor will provide Company with regular written status reports, in a mutually agreed upon format, detailing its progress of the services and any problems that may affect the milestone dates for completion of services.",
+    "supporting_documents": ["NA"],
+    "category": "Reporting",
+    "frequency": "Weekly",
+    "deliverable": "Written Report",
+    "actions_notes": "Such reports shall include, but not be limited to, cash flow reports, monthly forecast/accruals/actuals, progress to schedule, construction planning two-week look ahead, safety and QA/QC reporting. (Action set format, details, frequency, senders, recipients/distribution) 5/10 - have talked about it, financial sections, rules of credit. 1-week look ahead - Progress from previous week - Submittal on Tuesdays, (Monday to Saturday is work week) - Wed to Fri reports from the field - second week after the saturday - 1-week - Starting with construction in the field - broken out by assest - Mock report 5/19 with process flow for QISG and for Xcel - Done by 5/31 PDF for invoice system - Procor weekly upload of electronic data - quick run through of where and the POWER BI reports (co-develop the reports) - eventually sync with financial forecast. 6/13 Rules of credit are defined. Tweaking 3-week look ahead to less detail, more usable format. Need to draft process flow map to reach final report, 3-week look ahead, and other invoices. 7/12 3 week look ahead and 90 day look ahead formats determined and stored in PROCOR. Schedule data updated every Thursday.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Larry Brown"],
+    "raci_accountable": ["Nathan Ball", "Shawn"],
+    "raci_consult": ["Barbra Mikolajczyk", "Xcel to review field (Stephan) notes with invoice PDF"],
+    "raci_inform": ["Project Controls Team"],
+    "compliance_tracking": "Upcoming",
+    "parsed_content": {
+      "extracted_text": "SOW §10.1 Reporting and Billing: Contractor will provide Company with regular written status reports, in a mutually agreed upon format, detailing its progress of the services and any problems that may affect the milestone dates for completion of services. Such reports shall include, but not be limited to: cash flow reports, monthly forecast/accruals/actuals, progress to schedule, construction planning two-week look ahead, safety and QA/QC reporting.",
+      "key_terms": ["Status Reports", "Written Format", "Cash Flow", "Forecast", "Schedule", "Safety", "QA/QC"],
+      "dates_extracted": ["Tuesdays", "Thursday"],
+      "reporting_frequency": "Weekly",
+      "report_contents": ["Cash flow reports", "Monthly forecast/accruals/actuals", "Progress to schedule", "Construction planning two-week look ahead", "Safety reports", "QA/QC reporting"]
+    },
+    "source": {
+      "contract_id": "contract-001",
+      "section_locator": "SOW §10.1",
+      "page_refs": [{"page": 15, "section": "10.1"}],
+      "paragraph_refs": ["Para 1-3"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.95,
+          "deliverable": 0.92,
+          "category": 0.98
+        },
+        "overall_confidence": 0.95
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "6",
+    "agreement_section": "6.1",
+    "section_title": "Procurement Responsibilities",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Materials Procurement",
+    "duties_responsibilities": "Contractor to procure long-lead materials per Approved Vendor List; Company to approve substitutions.",
+    "supporting_documents": ["Exhibit B - AVL"],
+    "category": "Scope",
+    "frequency": "Milestone",
+    "deliverable": "Procurement status report",
+    "actions_notes": "Track transformer lead times; substitution policy clarifications pending.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Contractor PM"],
+    "raci_accountable": ["Owner Rep"],
+    "raci_consult": ["Supply Chain"],
+    "raci_inform": ["Project Controls"],
+    "compliance_tracking": "At Risk",
+    "parsed_content": {
+      "extracted_text": "SOW §6.1 Procurement Responsibilities: Contractor shall procure long-lead materials in accordance with the Approved Vendor List (AVL) as set forth in Exhibit B. Any substitutions from the AVL require written approval by Company prior to procurement.",
+      "key_terms": ["Procurement", "Long-lead materials", "Approved Vendor List", "AVL", "Substitutions", "Written approval"],
+      "references": ["Exhibit B - AVL"],
+      "conditions": ["Must use AVL", "Substitutions require written approval"]
+    },
+    "source": {
+      "contract_id": "contract-001",
+      "section_locator": "§6.1",
+      "page_refs": [{"page": 12, "section": "6.1"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.8,
+          "deliverable": 0.76,
+          "category": 0.9
+        },
+        "overall_confidence": 0.82
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "12",
+    "agreement_section": "1.3",
+    "section_title": "Contractor Procured Materials",
+    "agreement_or_exhibit_ref": "Exhibit A",
+    "topic": "Contractor Procured Materials",
+    "duties_responsibilities": "If Company elects for Contractor to procure conductor, insulators, or hardware for transmission construction, or if Contractor to procure any substation equipment, or if Contractor conducts quality support activities related to either Party's procurement at manufacturing facilities under this SOW, the Parties agree that such purchases and associated costs are not included in the Cost Caps or FATC and are not subject to, nor apply towards, the Cost Caps.",
+    "supporting_documents": ["Invoices"],
+    "category": "Cost Controls - FATC",
+    "frequency": "Procurement dependent",
+    "deliverable": "Non-FATC invoice",
+    "actions_notes": "If Contractor procures these materials - there will need to be a clear delineation of what is in the FATC and what is not included - Action - review invoice process, supporting documents and determine how segregation of FATC components and non-FATC components will be made clear and tracked accordingly - Sep work order. Work order driven by the PM. 6/13 Still need to draft process",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Aaron Poole", "Josh Peterson (tline)", "Aaron Wilson (subs)"],
+    "raci_accountable": ["PMs"],
+    "raci_consult": ["Engineering", "Procurement"],
+    "raci_inform": ["Controls Team"],
+    "compliance_tracking": "Not Applicable at this time",
+    "parsed_content": {
+      "extracted_text": "Exhibit A §1.3 Contractor Procured Materials: If Company elects for Contractor to procure conductor, insulators, or hardware for transmission construction, or if Contractor procures any substation equipment, or if Contractor conducts quality support activities related to either Party's procurement at manufacturing facilities under this SOW, the Parties agree that such purchases and associated costs are not included in the Cost Caps or FATC and are not subject to, nor apply towards, the Cost Caps.",
+      "key_terms": ["Procure", "Conductor", "Insulators", "Hardware", "Transmission", "Substation equipment", "Cost Caps", "FATC"],
+      "materials_covered": ["Conductor", "Insulators", "Hardware for transmission construction", "Substation equipment"],
+      "exclusions": ["Not included in Cost Caps", "Not included in FATC", "Not subject to Cost Caps"],
+      "conditions": ["If Company elects", "Quality support activities at manufacturing facilities"]
+    },
+    "source": {
+      "contract_id": "contract-001",
+      "section_locator": "Exhibit A §1.3",
+      "page_refs": [{"page": 25, "section": "1.3"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.75,
+          "deliverable": 0.82,
+          "category": 0.88
+        },
+        "overall_confidence": 0.82
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "9",
+    "agreement_section": "9.3",
+    "section_title": "Payment Terms",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Cash Flow & Invoicing",
+    "duties_responsibilities": "Net 30 from undisputed invoice receipt; retainage 10% released upon Substantial Completion.",
+    "supporting_documents": ["Exhibit D - Schedule of Values"],
+    "category": "Financial",
+    "frequency": "Monthly",
+    "deliverable": "Monthly invoice + SoV",
+    "actions_notes": "Align SoV coding with Pathway Groups; confirm retainage ledger.",
+    "open_actions": false,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Contractor Finance"],
+    "raci_accountable": ["Owner Finance"],
+    "raci_consult": ["Project Controls"],
+    "raci_inform": ["PMO"],
+    "compliance_tracking": "Unknown",
+    "parsed_content": {
+      "extracted_text": "SOW §9.3 Payment Terms: Payment shall be made within thirty (30) days (Net 30) from the date of receipt of an undisputed invoice. Retainage of ten percent (10%) shall be held until Substantial Completion, at which time such retainage shall be released.",
+      "key_terms": ["Net 30", "Payment terms", "Retainage", "10%", "Substantial Completion", "Invoice"],
+      "dates_extracted": ["30 days"],
+      "amounts": ["10%"],
+      "payment_timeline": "Net 30 from receipt",
+      "retainage_release": "Upon Substantial Completion"
+    },
+    "source": {
+      "contract_id": "contract-001",
+      "section_locator": "§9.3",
+      "page_refs": [{"page": 18, "section": "9.3"}],
+      "paragraph_refs": ["Para 1-2"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.9,
+          "deliverable": 0.92,
+          "category": 0.99
+        },
+        "overall_confidence": 0.94
+      }
+    }
+  }
+]

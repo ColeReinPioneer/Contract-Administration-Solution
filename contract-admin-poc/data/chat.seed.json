@@ -1,0 +1,18 @@
+[
+  {
+    "match": ["reimbursement rate", "letter of credit", "loc"],
+    "answer": "Reimbursement for LOC actual costs is 0.95% of the LOC value, capped at 1.5%. See SOW §4.2 (p.7).",
+    "citations": [{ "section": "SOW §4.2", "page": 7 }]
+  },
+  {
+    "match": ["who is responsible", "responsible", "raci", "loc compliance"],
+    "answer": "Responsible: Brandon Dittel; Accountable: Nathan Ball; Inform: Heather Brickey, Aaron Poole. Source: SOW §4.2 (p.7).",
+    "citations": [{ "section": "SOW §4.2", "page": 7 }]
+  },
+  {
+    "match": ["payment terms", "net 30", "retainage", "invoice"],
+    "answer": "Payment terms are Net 30 on undisputed invoices; retainage is 10% released at Substantial Completion. See §9.3 (p.18).",
+    "citations": [{ "section": "§9.3", "page": 18 }]
+  }
+]
+

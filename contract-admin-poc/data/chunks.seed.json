@@ -1,0 +1,21 @@
+[
+  {
+    "chunk_id": "c1",
+    "contract_id": "contract-001",
+    "page": 7,
+    "text": "SOW §4.2 Letter of Credit: Company shall reimburse Contractor for actual costs of the LOCs. Rate 0.95% of LOC value, capped at 1.5%."
+  },
+  {
+    "chunk_id": "c2",
+    "contract_id": "contract-001",
+    "page": 12,
+    "text": "§6.1 Procurement Responsibilities: Contractor procures long-lead materials per AVL. Substitutions require written approval by Company."
+  },
+  {
+    "chunk_id": "c3",
+    "contract_id": "contract-001",
+    "page": 18,
+    "text": "§9.3 Payment Terms: Net 30 from receipt of undisputed invoice. Retainage ten percent; released at Substantial Completion."
+  }
+]
+
