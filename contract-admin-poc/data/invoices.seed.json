@@ -1,0 +1,1283 @@
+[
+  {
+    "invoice_id": "invoice-001",
+    "invoice_number": "INV-2024-001",
+    "invoice_date": "2024-07-01",
+    "due_date": "2024-08-01",
+    "amount": 125000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-001.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Transmission Construction",
+        "quantity": 480,
+        "unit_price": 150.00,
+        "amount": 72000.00
+      },
+      {
+        "description": "Materials - Conductor",
+        "quantity": 5000,
+        "unit_price": 8.50,
+        "amount": 42500.00
+      },
+      {
+        "description": "Equipment Rental",
+        "quantity": 1,
+        "unit_price": 10500.00,
+        "amount": 10500.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-002",
+    "invoice_number": "INV-2024-002",
+    "invoice_date": "2024-07-05",
+    "due_date": "2024-08-05",
+    "amount": 87500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-002.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Substation Work",
+        "quantity": 320,
+        "unit_price": 145.00,
+        "amount": 46400.00
+      },
+      {
+        "description": "Materials - Transformers",
+        "quantity": 2,
+        "unit_price": 18000.00,
+        "amount": 36000.00
+      },
+      {
+        "description": "Safety Equipment",
+        "quantity": 1,
+        "unit_price": 5100.00,
+        "amount": 5100.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-003",
+    "invoice_number": "INV-2024-003",
+    "invoice_date": "2024-07-10",
+    "due_date": "2024-08-10",
+    "amount": 156750.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-003.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Construction",
+        "quantity": 600,
+        "unit_price": 175.00,
+        "amount": 105000.00
+      },
+      {
+        "description": "Materials - Hardware",
+        "quantity": 15000,
+        "unit_price": 2.85,
+        "amount": 42750.00
+      },
+      {
+        "description": "Overhead",
+        "quantity": 1,
+        "unit_price": 9000.00,
+        "amount": 9000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-004",
+    "invoice_number": "INV-2024-004",
+    "invoice_date": "2024-07-15",
+    "due_date": "2024-08-15",
+    "amount": 98000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-004.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Installation",
+        "quantity": 400,
+        "unit_price": 155.00,
+        "amount": 62000.00
+      },
+      {
+        "description": "Materials - Insulators",
+        "quantity": 2000,
+        "unit_price": 15.00,
+        "amount": 30000.00
+      },
+      {
+        "description": "Transportation",
+        "quantity": 1,
+        "unit_price": 6000.00,
+        "amount": 6000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-005",
+    "invoice_number": "INV-2024-005",
+    "invoice_date": "2024-07-20",
+    "due_date": "2024-08-20",
+    "amount": 134500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-005.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Testing & Commissioning",
+        "quantity": 450,
+        "unit_price": 160.00,
+        "amount": 72000.00
+      },
+      {
+        "description": "Materials - Testing Equipment",
+        "quantity": 1,
+        "unit_price": 45000.00,
+        "amount": 45000.00
+      },
+      {
+        "description": "Consulting Services",
+        "quantity": 50,
+        "unit_price": 350.00,
+        "amount": 17500.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-006",
+    "invoice_number": "INV-2024-006",
+    "invoice_date": "2024-07-25",
+    "due_date": "2024-08-25",
+    "amount": 112000.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-006.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 500,
+        "unit_price": 140.00,
+        "amount": 70000.00
+      },
+      {
+        "description": "Materials - Substation Components",
+        "quantity": 1,
+        "unit_price": 32000.00,
+        "amount": 32000.00
+      },
+      {
+        "description": "Engineering Services",
+        "quantity": 40,
+        "unit_price": 250.00,
+        "amount": 10000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-007",
+    "invoice_number": "INV-2024-007",
+    "invoice_date": "2024-07-28",
+    "due_date": "2024-08-28",
+    "amount": 89500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-007.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Substation Installation",
+        "quantity": 380,
+        "unit_price": 150.00,
+        "amount": 57000.00
+      },
+      {
+        "description": "Materials - Control Systems",
+        "quantity": 1,
+        "unit_price": 25000.00,
+        "amount": 25000.00
+      },
+      {
+        "description": "Quality Control",
+        "quantity": 1,
+        "unit_price": 7500.00,
+        "amount": 7500.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-008",
+    "invoice_number": "INV-2024-008",
+    "invoice_date": "2024-08-01",
+    "due_date": "2024-09-01",
+    "amount": 168000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-008.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Transmission Line",
+        "quantity": 700,
+        "unit_price": 165.00,
+        "amount": 115500.00
+      },
+      {
+        "description": "Materials - Towers",
+        "quantity": 25,
+        "unit_price": 1800.00,
+        "amount": 45000.00
+      },
+      {
+        "description": "Site Preparation",
+        "quantity": 1,
+        "unit_price": 7500.00,
+        "amount": 7500.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-009",
+    "invoice_number": "INV-2024-009",
+    "invoice_date": "2024-08-05",
+    "due_date": "2024-09-05",
+    "amount": 102500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-009.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 450,
+        "unit_price": 145.00,
+        "amount": 65250.00
+      },
+      {
+        "description": "Materials - Electrical Components",
+        "quantity": 1,
+        "unit_price": 30000.00,
+        "amount": 30000.00
+      },
+      {
+        "description": "Project Management",
+        "quantity": 1,
+        "unit_price": 7250.00,
+        "amount": 7250.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-010",
+    "invoice_number": "INV-2024-010",
+    "invoice_date": "2024-08-10",
+    "due_date": "2024-09-10",
+    "amount": 145000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-010.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Final Installation",
+        "quantity": 550,
+        "unit_price": 155.00,
+        "amount": 85250.00
+      },
+      {
+        "description": "Materials - Final Components",
+        "quantity": 1,
+        "unit_price": 50000.00,
+        "amount": 50000.00
+      },
+      {
+        "description": "Commissioning",
+        "quantity": 1,
+        "unit_price": 9750.00,
+        "amount": 9750.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-011",
+    "invoice_number": "INV-2024-011",
+    "invoice_date": "2024-08-15",
+    "due_date": "2024-09-15",
+    "amount": 132000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-011.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Maintenance",
+        "quantity": 480,
+        "unit_price": 180.00,
+        "amount": 86400.00
+      },
+      {
+        "description": "Materials - Replacement Parts",
+        "quantity": 1,
+        "unit_price": 38000.00,
+        "amount": 38000.00
+      },
+      {
+        "description": "Emergency Services",
+        "quantity": 1,
+        "unit_price": 7600.00,
+        "amount": 7600.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-012",
+    "invoice_number": "INV-2024-012",
+    "invoice_date": "2024-08-20",
+    "due_date": "2024-09-20",
+    "amount": 95500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-012.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 420,
+        "unit_price": 140.00,
+        "amount": 58800.00
+      },
+      {
+        "description": "Materials - Additional Components",
+        "quantity": 1,
+        "unit_price": 28000.00,
+        "amount": 28000.00
+      },
+      {
+        "description": "Documentation",
+        "quantity": 1,
+        "unit_price": 8700.00,
+        "amount": 8700.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-013",
+    "invoice_number": "INV-2024-013",
+    "invoice_date": "2024-08-25",
+    "due_date": "2024-09-25",
+    "amount": 178500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-013.pdf",
+    "line_items": [
+      {
+        "description": "Labor - System Upgrade",
+        "quantity": 750,
+        "unit_price": 170.00,
+        "amount": 127500.00
+      },
+      {
+        "description": "Materials - Upgrade Components",
+        "quantity": 1,
+        "unit_price": 42000.00,
+        "amount": 42000.00
+      },
+      {
+        "description": "Training",
+        "quantity": 1,
+        "unit_price": 9000.00,
+        "amount": 9000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-014",
+    "invoice_number": "INV-2024-014",
+    "invoice_date": "2024-09-01",
+    "due_date": "2024-10-01",
+    "amount": 108500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-014.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 500,
+        "unit_price": 145.00,
+        "amount": 72500.00
+      },
+      {
+        "description": "Materials - Final Installations",
+        "quantity": 1,
+        "unit_price": 30000.00,
+        "amount": 30000.00
+      },
+      {
+        "description": "Final Inspection",
+        "quantity": 1,
+        "unit_price": 6000.00,
+        "amount": 6000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-015",
+    "invoice_number": "INV-2024-015",
+    "invoice_date": "2024-09-05",
+    "due_date": "2024-10-05",
+    "amount": 141000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-015.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Ongoing Work",
+        "quantity": 600,
+        "unit_price": 155.00,
+        "amount": 93000.00
+      },
+      {
+        "description": "Materials - Ongoing Supplies",
+        "quantity": 1,
+        "unit_price": 40000.00,
+        "amount": 40000.00
+      },
+      {
+        "description": "Support Services",
+        "quantity": 1,
+        "unit_price": 8000.00,
+        "amount": 8000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-016",
+    "invoice_number": "INV-2024-016",
+    "invoice_date": "2024-09-10",
+    "due_date": "2024-10-10",
+    "amount": 87500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-016.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 400,
+        "unit_price": 140.00,
+        "amount": 56000.00
+      },
+      {
+        "description": "Materials - Pathway Components",
+        "quantity": 1,
+        "unit_price": 25000.00,
+        "amount": 25000.00
+      },
+      {
+        "description": "Site Services",
+        "quantity": 1,
+        "unit_price": 6500.00,
+        "amount": 6500.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-017",
+    "invoice_number": "INV-2024-017",
+    "invoice_date": "2024-09-15",
+    "due_date": "2024-10-15",
+    "amount": 159500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-017.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Expansion Work",
+        "quantity": 700,
+        "unit_price": 165.00,
+        "amount": 115500.00
+      },
+      {
+        "description": "Materials - Expansion Components",
+        "quantity": 1,
+        "unit_price": 38000.00,
+        "amount": 38000.00
+      },
+      {
+        "description": "Engineering",
+        "quantity": 1,
+        "unit_price": 6000.00,
+        "amount": 6000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-018",
+    "invoice_number": "INV-2024-018",
+    "invoice_date": "2024-09-20",
+    "due_date": "2024-10-20",
+    "amount": 112500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-018.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 500,
+        "unit_price": 145.00,
+        "amount": 72500.00
+      },
+      {
+        "description": "Materials - Pathway Equipment",
+        "quantity": 1,
+        "unit_price": 32000.00,
+        "amount": 32000.00
+      },
+      {
+        "description": "Testing",
+        "quantity": 1,
+        "unit_price": 8000.00,
+        "amount": 8000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-019",
+    "invoice_number": "INV-2024-019",
+    "invoice_date": "2024-09-25",
+    "due_date": "2024-10-25",
+    "amount": 138000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-019.pdf",
+    "line_items": [
+      {
+        "description": "Labor - System Maintenance",
+        "quantity": 580,
+        "unit_price": 160.00,
+        "amount": 92800.00
+      },
+      {
+        "description": "Materials - Maintenance Parts",
+        "quantity": 1,
+        "unit_price": 36000.00,
+        "amount": 36000.00
+      },
+      {
+        "description": "Maintenance Services",
+        "quantity": 1,
+        "unit_price": 9200.00,
+        "amount": 9200.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-020",
+    "invoice_number": "INV-2024-020",
+    "invoice_date": "2024-10-01",
+    "due_date": "2024-11-01",
+    "amount": 96500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-020.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 450,
+        "unit_price": 140.00,
+        "amount": 63000.00
+      },
+      {
+        "description": "Materials - Pathway Materials",
+        "quantity": 1,
+        "unit_price": 27000.00,
+        "amount": 27000.00
+      },
+      {
+        "description": "Project Services",
+        "quantity": 1,
+        "unit_price": 6500.00,
+        "amount": 6500.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-021",
+    "invoice_number": "INV-2024-021",
+    "invoice_date": "2024-10-05",
+    "due_date": "2024-11-05",
+    "amount": 167500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-021.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Major Installation",
+        "quantity": 750,
+        "unit_price": 170.00,
+        "amount": 127500.00
+      },
+      {
+        "description": "Materials - Major Components",
+        "quantity": 1,
+        "unit_price": 35000.00,
+        "amount": 35000.00
+      },
+      {
+        "description": "Installation Services",
+        "quantity": 1,
+        "unit_price": 5000.00,
+        "amount": 5000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-022",
+    "invoice_number": "INV-2024-022",
+    "invoice_date": "2024-10-10",
+    "due_date": "2024-11-10",
+    "amount": 104500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-022.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 480,
+        "unit_price": 145.00,
+        "amount": 69600.00
+      },
+      {
+        "description": "Materials - Pathway Supplies",
+        "quantity": 1,
+        "unit_price": 28000.00,
+        "amount": 28000.00
+      },
+      {
+        "description": "Support Services",
+        "quantity": 1,
+        "unit_price": 6900.00,
+        "amount": 6900.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-023",
+    "invoice_number": "INV-2024-023",
+    "invoice_date": "2024-10-15",
+    "due_date": "2024-11-15",
+    "amount": 152000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-023.pdf",
+    "line_items": [
+      {
+        "description": "Labor - System Work",
+        "quantity": 680,
+        "unit_price": 165.00,
+        "amount": 112200.00
+      },
+      {
+        "description": "Materials - System Components",
+        "quantity": 1,
+        "unit_price": 33000.00,
+        "amount": 33000.00
+      },
+      {
+        "description": "System Services",
+        "quantity": 1,
+        "unit_price": 6800.00,
+        "amount": 6800.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-024",
+    "invoice_number": "INV-2024-024",
+    "invoice_date": "2024-10-20",
+    "due_date": "2024-11-20",
+    "amount": 91500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-024.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 420,
+        "unit_price": 140.00,
+        "amount": 58800.00
+      },
+      {
+        "description": "Materials - Pathway Items",
+        "quantity": 1,
+        "unit_price": 26000.00,
+        "amount": 26000.00
+      },
+      {
+        "description": "Project Management",
+        "quantity": 1,
+        "unit_price": 6700.00,
+        "amount": 6700.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-025",
+    "invoice_number": "INV-2024-025",
+    "invoice_date": "2024-10-25",
+    "due_date": "2024-11-25",
+    "amount": 144500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-025.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Ongoing Work",
+        "quantity": 620,
+        "unit_price": 160.00,
+        "amount": 99200.00
+      },
+      {
+        "description": "Materials - Ongoing Supplies",
+        "quantity": 1,
+        "unit_price": 37000.00,
+        "amount": 37000.00
+      },
+      {
+        "description": "Ongoing Services",
+        "quantity": 1,
+        "unit_price": 8300.00,
+        "amount": 8300.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-026",
+    "invoice_number": "INV-2024-026",
+    "invoice_date": "2024-11-01",
+    "due_date": "2024-12-01",
+    "amount": 99800.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-026.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 460,
+        "unit_price": 145.00,
+        "amount": 66700.00
+      },
+      {
+        "description": "Materials - Pathway Components",
+        "quantity": 1,
+        "unit_price": 26000.00,
+        "amount": 26000.00
+      },
+      {
+        "description": "Additional Services",
+        "quantity": 1,
+        "unit_price": 7100.00,
+        "amount": 7100.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-027",
+    "invoice_number": "INV-2024-027",
+    "invoice_date": "2024-11-05",
+    "due_date": "2024-12-05",
+    "amount": 161000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-027.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Major Project Work",
+        "quantity": 720,
+        "unit_price": 170.00,
+        "amount": 122400.00
+      },
+      {
+        "description": "Materials - Project Components",
+        "quantity": 1,
+        "unit_price": 32000.00,
+        "amount": 32000.00
+      },
+      {
+        "description": "Project Services",
+        "quantity": 1,
+        "unit_price": 6600.00,
+        "amount": 6600.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-028",
+    "invoice_number": "INV-2024-028",
+    "invoice_date": "2024-11-10",
+    "due_date": "2024-12-10",
+    "amount": 107500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-028.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 490,
+        "unit_price": 145.00,
+        "amount": 71050.00
+      },
+      {
+        "description": "Materials - Pathway Materials",
+        "quantity": 1,
+        "unit_price": 29000.00,
+        "amount": 29000.00
+      },
+      {
+        "description": "Project Support",
+        "quantity": 1,
+        "unit_price": 7450.00,
+        "amount": 7450.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-029",
+    "invoice_number": "INV-2024-029",
+    "invoice_date": "2024-11-15",
+    "due_date": "2024-12-15",
+    "amount": 139500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-029.pdf",
+    "line_items": [
+      {
+        "description": "Labor - System Work",
+        "quantity": 600,
+        "unit_price": 165.00,
+        "amount": 99000.00
+      },
+      {
+        "description": "Materials - System Supplies",
+        "quantity": 1,
+        "unit_price": 34000.00,
+        "amount": 34000.00
+      },
+      {
+        "description": "System Support",
+        "quantity": 1,
+        "unit_price": 6500.00,
+        "amount": 6500.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-030",
+    "invoice_number": "INV-2024-030",
+    "invoice_date": "2024-11-20",
+    "due_date": "2024-12-20",
+    "amount": 94200.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-030.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 440,
+        "unit_price": 140.00,
+        "amount": 61600.00
+      },
+      {
+        "description": "Materials - Pathway Equipment",
+        "quantity": 1,
+        "unit_price": 25000.00,
+        "amount": 25000.00
+      },
+      {
+        "description": "Final Services",
+        "quantity": 1,
+        "unit_price": 7600.00,
+        "amount": 7600.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-031",
+    "invoice_number": "INV-2024-031",
+    "invoice_date": "2024-11-25",
+    "due_date": "2024-12-25",
+    "amount": 155000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-031.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Final Work",
+        "quantity": 700,
+        "unit_price": 170.00,
+        "amount": 119000.00
+      },
+      {
+        "description": "Materials - Final Components",
+        "quantity": 1,
+        "unit_price": 30000.00,
+        "amount": 30000.00
+      },
+      {
+        "description": "Final Services",
+        "quantity": 1,
+        "unit_price": 6000.00,
+        "amount": 6000.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-032",
+    "invoice_number": "INV-2024-032",
+    "invoice_date": "2024-12-01",
+    "due_date": "2025-01-01",
+    "amount": 101500.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-032.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 470,
+        "unit_price": 145.00,
+        "amount": 68150.00
+      },
+      {
+        "description": "Materials - Pathway Final",
+        "quantity": 1,
+        "unit_price": 27000.00,
+        "amount": 27000.00
+      },
+      {
+        "description": "Completion Services",
+        "quantity": 1,
+        "unit_price": 6350.00,
+        "amount": 6350.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-033",
+    "invoice_number": "INV-2024-033",
+    "invoice_date": "2024-12-05",
+    "due_date": "2025-01-05",
+    "amount": 148500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-033.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Year End Work",
+        "quantity": 650,
+        "unit_price": 165.00,
+        "amount": 107250.00
+      },
+      {
+        "description": "Materials - Year End Supplies",
+        "quantity": 1,
+        "unit_price": 35000.00,
+        "amount": 35000.00
+      },
+      {
+        "description": "Year End Services",
+        "quantity": 1,
+        "unit_price": 6250.00,
+        "amount": 6250.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-034",
+    "invoice_number": "INV-2024-034",
+    "invoice_date": "2024-12-10",
+    "due_date": "2025-01-10",
+    "amount": 92400.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-034.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 430,
+        "unit_price": 140.00,
+        "amount": 60200.00
+      },
+      {
+        "description": "Materials - Pathway Supplies",
+        "quantity": 1,
+        "unit_price": 25000.00,
+        "amount": 25000.00
+      },
+      {
+        "description": "Project Completion",
+        "quantity": 1,
+        "unit_price": 7200.00,
+        "amount": 7200.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-035",
+    "invoice_number": "INV-2024-035",
+    "invoice_date": "2024-12-15",
+    "due_date": "2025-01-15",
+    "amount": 163500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-035.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Final Installation",
+        "quantity": 730,
+        "unit_price": 170.00,
+        "amount": 124100.00
+      },
+      {
+        "description": "Materials - Final Installations",
+        "quantity": 1,
+        "unit_price": 33000.00,
+        "amount": 33000.00
+      },
+      {
+        "description": "Final Installation Services",
+        "quantity": 1,
+        "unit_price": 6400.00,
+        "amount": 6400.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-036",
+    "invoice_number": "INV-2024-036",
+    "invoice_date": "2024-12-20",
+    "due_date": "2025-01-20",
+    "amount": 97800.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-036.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 450,
+        "unit_price": 145.00,
+        "amount": 65250.00
+      },
+      {
+        "description": "Materials - Pathway Final",
+        "quantity": 1,
+        "unit_price": 25000.00,
+        "amount": 25000.00
+      },
+      {
+        "description": "Final Project Services",
+        "quantity": 1,
+        "unit_price": 7550.00,
+        "amount": 7550.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-037",
+    "invoice_number": "INV-2024-037",
+    "invoice_date": "2024-12-25",
+    "due_date": "2025-01-25",
+    "amount": 136500.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-037.pdf",
+    "line_items": [
+      {
+        "description": "Labor - End of Year Work",
+        "quantity": 590,
+        "unit_price": 160.00,
+        "amount": 94400.00
+      },
+      {
+        "description": "Materials - End of Year Supplies",
+        "quantity": 1,
+        "unit_price": 34000.00,
+        "amount": 34000.00
+      },
+      {
+        "description": "End of Year Services",
+        "quantity": 1,
+        "unit_price": 8100.00,
+        "amount": 8100.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-038",
+    "invoice_number": "INV-2024-038",
+    "invoice_date": "2024-12-30",
+    "due_date": "2025-01-30",
+    "amount": 95200.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-038.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 440,
+        "unit_price": 140.00,
+        "amount": 61600.00
+      },
+      {
+        "description": "Materials - Pathway Materials",
+        "quantity": 1,
+        "unit_price": 26000.00,
+        "amount": 26000.00
+      },
+      {
+        "description": "Project Final Services",
+        "quantity": 1,
+        "unit_price": 7600.00,
+        "amount": 7600.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-039",
+    "invoice_number": "INV-2024-039",
+    "invoice_date": "2025-01-05",
+    "due_date": "2025-02-05",
+    "amount": 150000.00,
+    "contract_id": "contract-001",
+    "contract_number": "XEL-2024-001",
+    "vendor": "QISG",
+    "status": "Flagged",
+    "pdf_file": "/samples/invoices/invoice-039.pdf",
+    "line_items": [
+      {
+        "description": "Labor - New Year Work",
+        "quantity": 680,
+        "unit_price": 165.00,
+        "amount": 112200.00
+      },
+      {
+        "description": "Materials - New Year Components",
+        "quantity": 1,
+        "unit_price": 31000.00,
+        "amount": 31000.00
+      },
+      {
+        "description": "New Year Services",
+        "quantity": 1,
+        "unit_price": 6800.00,
+        "amount": 6800.00
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-040",
+    "invoice_number": "INV-2024-040",
+    "invoice_date": "2025-01-10",
+    "due_date": "2025-02-10",
+    "amount": 96800.00,
+    "contract_id": "contract-002",
+    "contract_number": "XEL-2024-002",
+    "vendor": "QISG",
+    "status": "Pending",
+    "pdf_file": "/samples/invoices/invoice-040.pdf",
+    "line_items": [
+      {
+        "description": "Labor - Pathway Project",
+        "quantity": 460,
+        "unit_price": 140.00,
+        "amount": 64400.00
+      },
+      {
+        "description": "Materials - Pathway Final Components",
+        "quantity": 1,
+        "unit_price": 25000.00,
+        "amount": 25000.00
+      },
+      {
+        "description": "Final Pathway Services",
+        "quantity": 1,
+        "unit_price": 7400.00,
+        "amount": 7400.00
+      }
+    ]
+  }
+]
+

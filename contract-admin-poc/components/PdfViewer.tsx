@@ -1,17 +1,46 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, Component, ErrorInfo, ReactNode } from "react";
 import { Document, Page, pdfjs } from "react-pdf";
 import "react-pdf/dist/Page/AnnotationLayer.css";
 import "react-pdf/dist/Page/TextLayer.css";
 
-// Set up PDF.js worker
+// Set up PDF.js worker - use local worker file from public directory
+// This is more reliable than CDN and avoids CORS/fetch issues
 if (typeof window !== "undefined") {
-  pdfjs.GlobalWorkerOptions.workerSrc = `//cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjs.version}/pdf.worker.min.js`;
+  // Use the local worker file from the public directory
+  pdfjs.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.js";
 }
 
 interface PdfViewerProps {
   file: string;
   currentPage: number;
   onPageChange?: (page: number) => void;
+}
+
+// Error Boundary to catch PDF loading errors
+class PdfErrorBoundary extends Component<
+  { children: ReactNode; onError: () => void },
+  { hasError: boolean }
+> {
+  constructor(props: { children: ReactNode; onError: () => void }) {
+    super(props);
+    this.state = { hasError: false };
+  }
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  componentDidCatch(error: Error, errorInfo: ErrorInfo) {
+    console.error("PDF Error Boundary caught:", error, errorInfo);
+    this.props.onError();
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return null; // Let parent handle the error display
+    }
+    return this.props.children;
+  }
 }
 
 // Placeholder PDF Component
@@ -64,7 +93,9 @@ export default function PdfViewer({ file, currentPage, onPageChange }: PdfViewer
   const [page, setPage] = useState(currentPage);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
+  const [showPlaceholder, setShowPlaceholder] = useState(false);
   const [contractName, setContractName] = useState("Contract");
+  const [errorMessage, setErrorMessage] = useState<string>("");
 
   useEffect(() => {
     setPage(currentPage);
@@ -77,6 +108,11 @@ export default function PdfViewer({ file, currentPage, onPageChange }: PdfViewer
     } else if (file.includes("contract-002") || file.includes("Pathway") || file.includes("QISG SOW")) {
       setContractName("Pathway Project - Substation Agreement");
     }
+    // Reset states when file changes
+    setLoading(true);
+    setError(false);
+    setShowPlaceholder(false);
+    setNumPages(null);
   }, [file]);
 
   function onDocumentLoadSuccess({ numPages }: { numPages: number }) {
@@ -87,8 +123,25 @@ export default function PdfViewer({ file, currentPage, onPageChange }: PdfViewer
 
   function onDocumentLoadError(error: Error) {
     console.error("Error loading PDF:", error);
+    console.error("PDF file path:", file);
     setLoading(false);
-    setError(true);
+    
+    // Check if it's a 404 error (file not found)
+    const errorMessage = error.message || "";
+    const is404 = errorMessage.includes("404") || 
+                  errorMessage.includes("Unexpected server response") ||
+                  errorMessage.includes("Failed to fetch");
+    
+    if (is404) {
+      // For 404 errors, show placeholder instead of error message
+      setShowPlaceholder(true);
+      setError(false);
+      setNumPages(32); // Set default pages for placeholder
+    } else {
+      setShowPlaceholder(false);
+      setError(true);
+      setErrorMessage(errorMessage);
+    }
   }
 
   function changePage(offset: number) {
@@ -99,19 +152,24 @@ export default function PdfViewer({ file, currentPage, onPageChange }: PdfViewer
     }
   }
 
-  // Show placeholder if error occurred
+  // Show error message if error occurred
   if (error) {
     return (
       <div className="flex flex-col h-full bg-slate-100">
         <div className="bg-white border-b border-slate-200 px-4 py-3 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <span className="px-4 py-1.5 text-sm font-medium text-slate-700">
-              Placeholder Document
+            <span className="px-4 py-1.5 text-sm font-medium text-red-700">
+              Error Loading PDF
             </span>
           </div>
         </div>
-        <div className="flex-1 overflow-auto">
-          <PlaceholderPdf contractName={contractName} totalPages={numPages || 32} />
+        <div className="flex-1 overflow-auto p-8">
+          <div className="bg-red-50 border border-red-200 rounded-lg p-6 max-w-2xl mx-auto">
+            <h3 className="text-lg font-semibold text-red-800 mb-2">Failed to Load PDF</h3>
+            <p className="text-red-700 mb-4">{errorMessage}</p>
+            <p className="text-sm text-red-600 mb-2">PDF Path: <code className="bg-red-100 px-2 py-1 rounded">{file}</code></p>
+            <p className="text-sm text-red-600">Please check that the PDF file exists at the specified path.</p>
+          </div>
         </div>
       </div>
     );
@@ -165,39 +223,47 @@ export default function PdfViewer({ file, currentPage, onPageChange }: PdfViewer
 
       {/* PDF Display */}
       <div className="flex-1 overflow-auto p-4 flex items-center justify-center">
-        {loading && (
-          <div className="flex flex-col items-center gap-4">
-            <div className="w-8 h-8 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
-            <p className="text-slate-600">Loading PDF...</p>
+        {showPlaceholder ? (
+          <div className="flex-1 overflow-auto">
+            <PlaceholderPdf contractName={contractName} totalPages={numPages || 32} />
           </div>
+        ) : (
+          <PdfErrorBoundary
+            onError={() => {
+              setShowPlaceholder(true);
+              setNumPages(32);
+              setLoading(false);
+            }}
+          >
+            <Document
+              file={file}
+              onLoadSuccess={onDocumentLoadSuccess}
+              onLoadError={onDocumentLoadError}
+              loading={
+                <div className="flex flex-col items-center gap-4">
+                  <div className="w-8 h-8 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
+                  <p className="text-slate-600">Loading PDF...</p>
+                </div>
+              }
+              error={
+                <div className="flex-1 overflow-auto">
+                  <PlaceholderPdf contractName={contractName} totalPages={numPages || 32} />
+                </div>
+              }
+              options={{
+                httpHeaders: {},
+                withCredentials: false,
+              }}
+            >
+              <Page
+                pageNumber={page}
+                renderTextLayer={true}
+                renderAnnotationLayer={true}
+                className="shadow-2xl border border-slate-300"
+              />
+            </Document>
+          </PdfErrorBoundary>
         )}
-        <Document
-          file={file}
-          onLoadSuccess={onDocumentLoadSuccess}
-          onLoadError={onDocumentLoadError}
-          loading={
-            <div className="flex flex-col items-center gap-4">
-              <div className="w-8 h-8 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
-              <p className="text-slate-600">Loading PDF...</p>
-            </div>
-          }
-          error={
-            <div className="flex-1 overflow-auto">
-              <PlaceholderPdf contractName={contractName} totalPages={numPages || 32} />
-            </div>
-          }
-          options={{
-            httpHeaders: {},
-            withCredentials: false,
-          }}
-        >
-          <Page
-            pageNumber={page}
-            renderTextLayer={true}
-            renderAnnotationLayer={true}
-            className="shadow-2xl border border-slate-300"
-          />
-        </Document>
       </div>
     </div>
   );

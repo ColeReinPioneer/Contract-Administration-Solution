@@ -209,5 +209,614 @@
         "overall_confidence": 0.94
       }
     }
+  },
+  {
+    "ca_tracker_ref": "10",
+    "agreement_section": "3.1",
+    "section_title": "Safety Compliance",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Safety Requirements",
+    "duties_responsibilities": "Contractor must maintain OSHA compliance and provide weekly safety reports.",
+    "supporting_documents": ["Safety Reports"],
+    "category": "Compliance",
+    "frequency": "Weekly",
+    "deliverable": "Safety Report",
+    "actions_notes": "Safety audit scheduled for next week. Need to ensure all personnel have current certifications.",
+    "open_actions": true,
+    "qisg_owners": ["Safety Manager"],
+    "xcel_owners": ["Safety Coordinator"],
+    "raci_responsible": ["Safety Manager"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": [],
+    "raci_inform": ["All Personnel"],
+    "compliance_tracking": "At Risk",
+    "parsed_content": {
+      "extracted_text": "SOW §3.1 Safety Compliance: Contractor must maintain OSHA compliance and provide weekly safety reports to Company.",
+      "key_terms": ["OSHA", "Safety", "Compliance", "Weekly Reports"],
+      "dates_extracted": ["Weekly"],
+      "compliance_requirements": ["OSHA compliance", "Weekly safety reports"]
+    },
+    "source": {
+      "contract_id": "contract-003",
+      "section_locator": "SOW §3.1",
+      "page_refs": [{"page": 5, "section": "3.1"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.95,
+          "deliverable": 0.9,
+          "category": 0.98
+        },
+        "overall_confidence": 0.94
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "11",
+    "agreement_section": "7.2",
+    "section_title": "Material Cost Tracking",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Material Costs",
+    "duties_responsibilities": "Contractor must track and report all material costs separately from labor costs.",
+    "supporting_documents": ["Material Invoices"],
+    "category": "Financial",
+    "frequency": "Monthly",
+    "deliverable": "Material Cost Report",
+    "actions_notes": "Material costs exceeding budget. Need to review vendor pricing and negotiate better rates.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Procurement Manager"],
+    "raci_accountable": ["Finance Manager"],
+    "raci_consult": ["Project Controls"],
+    "raci_inform": ["PMO"],
+    "compliance_tracking": "Non-Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §7.2 Material Cost Tracking: Contractor must track and report all material costs separately from labor costs on a monthly basis.",
+      "key_terms": ["Material Costs", "Tracking", "Reporting", "Monthly"],
+      "dates_extracted": ["Monthly"],
+      "reporting_requirements": ["Separate material from labor costs", "Monthly reporting"]
+    },
+    "source": {
+      "contract_id": "contract-003",
+      "section_locator": "SOW §7.2",
+      "page_refs": [{"page": 14, "section": "7.2"}],
+      "paragraph_refs": ["Para 1-2"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.88,
+          "deliverable": 0.85,
+          "category": 0.92
+        },
+        "overall_confidence": 0.88
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "13",
+    "agreement_section": "5.1",
+    "section_title": "Schedule Milestones",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Project Schedule",
+    "duties_responsibilities": "Contractor must meet all milestone dates as specified in Exhibit C.",
+    "supporting_documents": ["Exhibit C - Schedule"],
+    "category": "Schedule",
+    "frequency": "Milestone",
+    "deliverable": "Milestone Report",
+    "actions_notes": "Milestone 2 delayed by 2 weeks. Need to submit revised schedule for approval.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Project Scheduler"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": ["Construction Manager"],
+    "raci_inform": ["PMO"],
+    "compliance_tracking": "At Risk",
+    "parsed_content": {
+      "extracted_text": "SOW §5.1 Schedule Milestones: Contractor must meet all milestone dates as specified in Exhibit C. Any delays must be reported immediately.",
+      "key_terms": ["Milestones", "Schedule", "Exhibit C", "Delays"],
+      "references": ["Exhibit C - Schedule"],
+      "requirements": ["Meet milestone dates", "Report delays immediately"]
+    },
+    "source": {
+      "contract_id": "contract-003",
+      "section_locator": "SOW §5.1",
+      "page_refs": [{"page": 9, "section": "5.1"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.8,
+          "deliverable": 0.9,
+          "category": 0.95
+        },
+        "overall_confidence": 0.88
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "14",
+    "agreement_section": "8.3",
+    "section_title": "Quality Assurance",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "QA/QC Requirements",
+    "duties_responsibilities": "Contractor must maintain quality assurance program and conduct regular inspections.",
+    "supporting_documents": ["QA/QC Reports"],
+    "category": "Compliance",
+    "frequency": "Monthly",
+    "deliverable": "QA/QC Report",
+    "actions_notes": "Quality inspection passed. Next inspection scheduled for next month.",
+    "open_actions": false,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["QA Manager"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": [],
+    "raci_inform": ["Quality Team"],
+    "compliance_tracking": "Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §8.3 Quality Assurance: Contractor must maintain quality assurance program and conduct regular monthly inspections.",
+      "key_terms": ["Quality Assurance", "QA/QC", "Inspections", "Monthly"],
+      "dates_extracted": ["Monthly"],
+      "requirements": ["Maintain QA program", "Regular inspections"]
+    },
+    "source": {
+      "contract_id": "contract-003",
+      "section_locator": "SOW §8.3",
+      "page_refs": [{"page": 16, "section": "8.3"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.9,
+          "deliverable": 0.88,
+          "category": 0.94
+        },
+        "overall_confidence": 0.91
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "15",
+    "agreement_section": "11.2",
+    "section_title": "Environmental Compliance",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Environmental Requirements",
+    "duties_responsibilities": "Contractor must comply with all environmental regulations and obtain necessary permits.",
+    "supporting_documents": ["Permits", "Environmental Reports"],
+    "category": "Compliance",
+    "frequency": "Ongoing",
+    "deliverable": "Environmental Compliance Report",
+    "actions_notes": "Environmental permit renewal required. Application submitted, awaiting approval.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Environmental Coordinator"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": ["Legal"],
+    "raci_inform": ["Regulatory Affairs"],
+    "compliance_tracking": "Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §11.2 Environmental Compliance: Contractor must comply with all environmental regulations and obtain necessary permits prior to work commencement.",
+      "key_terms": ["Environmental", "Compliance", "Regulations", "Permits"],
+      "requirements": ["Comply with regulations", "Obtain permits"]
+    },
+    "source": {
+      "contract_id": "contract-003",
+      "section_locator": "SOW §11.2",
+      "page_refs": [{"page": 20, "section": "11.2"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.75,
+          "deliverable": 0.82,
+          "category": 0.9
+        },
+        "overall_confidence": 0.82
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "16",
+    "agreement_section": "12.1",
+    "section_title": "Change Orders",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Change Management",
+    "duties_responsibilities": "All change orders must be approved in writing before work commences.",
+    "supporting_documents": ["Change Order Forms"],
+    "category": "Scope",
+    "frequency": "As Needed",
+    "deliverable": "Change Order Approval",
+    "actions_notes": "Three pending change orders awaiting approval. Follow-up scheduled for next week.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Project Manager"],
+    "raci_accountable": ["Owner Representative"],
+    "raci_consult": ["Finance"],
+    "raci_inform": ["PMO"],
+    "compliance_tracking": "At Risk",
+    "parsed_content": {
+      "extracted_text": "SOW §12.1 Change Orders: All change orders must be approved in writing by Company before work commences.",
+      "key_terms": ["Change Orders", "Written Approval", "Work Commencement"],
+      "requirements": ["Written approval required", "Before work commences"]
+    },
+    "source": {
+      "contract_id": "contract-003",
+      "section_locator": "SOW §12.1",
+      "page_refs": [{"page": 22, "section": "12.1"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.7,
+          "deliverable": 0.9,
+          "category": 0.88
+        },
+        "overall_confidence": 0.83
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "17",
+    "agreement_section": "2.1",
+    "section_title": "Project Scope",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Scope Definition",
+    "duties_responsibilities": "Contractor shall perform all work as specified in Exhibit A.",
+    "supporting_documents": ["Exhibit A - Scope"],
+    "category": "Scope",
+    "frequency": "Ongoing",
+    "deliverable": "Scope Verification",
+    "actions_notes": "Scope verification completed. All work items aligned with contract.",
+    "open_actions": false,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Project Manager"],
+    "raci_accountable": ["Owner Representative"],
+    "raci_consult": [],
+    "raci_inform": ["PMO"],
+    "compliance_tracking": "Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §2.1 Project Scope: Contractor shall perform all work as specified in Exhibit A - Project Scope.",
+      "key_terms": ["Project Scope", "Exhibit A", "Work Specification"],
+      "references": ["Exhibit A - Scope"]
+    },
+    "source": {
+      "contract_id": "contract-004",
+      "section_locator": "SOW §2.1",
+      "page_refs": [{"page": 3, "section": "2.1"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.85,
+          "deliverable": 0.88,
+          "category": 0.92
+        },
+        "overall_confidence": 0.88
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "18",
+    "agreement_section": "4.3",
+    "section_title": "Payment Processing",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Invoice Processing",
+    "duties_responsibilities": "Invoices must be submitted by the 5th of each month for processing.",
+    "supporting_documents": ["Invoices"],
+    "category": "Financial",
+    "frequency": "Monthly",
+    "deliverable": "Monthly Invoice",
+    "actions_notes": "Invoice submission deadline approaching. Need to finalize this month's invoice.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Finance Manager"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": [],
+    "raci_inform": ["Accounting"],
+    "compliance_tracking": "Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §4.3 Payment Processing: Invoices must be submitted by the 5th of each month for processing.",
+      "key_terms": ["Payment", "Invoices", "Monthly", "5th of month"],
+      "dates_extracted": ["5th of each month"],
+      "requirements": ["Submit by 5th", "Monthly submission"]
+    },
+    "source": {
+      "contract_id": "contract-004",
+      "section_locator": "SOW §4.3",
+      "page_refs": [{"page": 8, "section": "4.3"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.92,
+          "deliverable": 0.9,
+          "category": 0.95
+        },
+        "overall_confidence": 0.92
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "19",
+    "agreement_section": "6.2",
+    "section_title": "Equipment Certification",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Equipment Requirements",
+    "duties_responsibilities": "All equipment must be certified and inspected before use.",
+    "supporting_documents": ["Certification Documents"],
+    "category": "Compliance",
+    "frequency": "Before Use",
+    "deliverable": "Certification Documentation",
+    "actions_notes": "Equipment certification expired. Renewal in process.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Equipment Manager"],
+    "raci_accountable": ["Safety Manager"],
+    "raci_consult": [],
+    "raci_inform": ["Operations"],
+    "compliance_tracking": "Non-Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §6.2 Equipment Certification: All equipment must be certified and inspected before use on the project.",
+      "key_terms": ["Equipment", "Certification", "Inspection", "Before Use"],
+      "requirements": ["Certification required", "Inspection before use"]
+    },
+    "source": {
+      "contract_id": "contract-004",
+      "section_locator": "SOW §6.2",
+      "page_refs": [{"page": 12, "section": "6.2"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.8,
+          "deliverable": 0.85,
+          "category": 0.9
+        },
+        "overall_confidence": 0.85
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "20",
+    "agreement_section": "9.1",
+    "section_title": "Progress Reporting",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Project Status",
+    "duties_responsibilities": "Weekly progress reports required every Friday.",
+    "supporting_documents": ["Progress Reports"],
+    "category": "Reporting",
+    "frequency": "Weekly",
+    "deliverable": "Weekly Progress Report",
+    "actions_notes": "Progress reports up to date. Next report due Friday.",
+    "open_actions": false,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Project Coordinator"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": [],
+    "raci_inform": ["PMO"],
+    "compliance_tracking": "Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §9.1 Progress Reporting: Weekly progress reports required every Friday by end of business day.",
+      "key_terms": ["Progress Reports", "Weekly", "Friday"],
+      "dates_extracted": ["Friday"],
+      "requirements": ["Weekly reports", "Friday submission"]
+    },
+    "source": {
+      "contract_id": "contract-004",
+      "section_locator": "SOW §9.1",
+      "page_refs": [{"page": 17, "section": "9.1"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.95,
+          "deliverable": 0.92,
+          "category": 0.96
+        },
+        "overall_confidence": 0.94
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "21",
+    "agreement_section": "3.2",
+    "section_title": "Labor Rate Compliance",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Labor Costs",
+    "duties_responsibilities": "Labor rates must not exceed rates specified in Exhibit B.",
+    "supporting_documents": ["Exhibit B - Labor Rates"],
+    "category": "Financial",
+    "frequency": "Ongoing",
+    "deliverable": "Labor Rate Verification",
+    "actions_notes": "Labor rate audit completed. All rates within contract limits.",
+    "open_actions": false,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Finance Manager"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": ["HR"],
+    "raci_inform": ["Accounting"],
+    "compliance_tracking": "Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §3.2 Labor Rate Compliance: Labor rates must not exceed rates specified in Exhibit B - Labor Rate Schedule.",
+      "key_terms": ["Labor Rates", "Exhibit B", "Rate Limits"],
+      "references": ["Exhibit B - Labor Rates"],
+      "requirements": ["Rates within limits", "Per Exhibit B"]
+    },
+    "source": {
+      "contract_id": "contract-005",
+      "section_locator": "SOW §3.2",
+      "page_refs": [{"page": 6, "section": "3.2"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.88,
+          "deliverable": 0.85,
+          "category": 0.94
+        },
+        "overall_confidence": 0.89
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "22",
+    "agreement_section": "5.3",
+    "section_title": "Material Delivery",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Material Procurement",
+    "duties_responsibilities": "Materials must be delivered according to schedule in Exhibit D.",
+    "supporting_documents": ["Exhibit D - Delivery Schedule"],
+    "category": "Schedule",
+    "frequency": "As Scheduled",
+    "deliverable": "Delivery Confirmation",
+    "actions_notes": "Material delivery delayed. Working with vendor to expedite.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Procurement Manager"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": ["Vendor"],
+    "raci_inform": ["Construction Manager"],
+    "compliance_tracking": "At Risk",
+    "parsed_content": {
+      "extracted_text": "SOW §5.3 Material Delivery: Materials must be delivered according to schedule specified in Exhibit D - Delivery Schedule.",
+      "key_terms": ["Material Delivery", "Schedule", "Exhibit D"],
+      "references": ["Exhibit D - Delivery Schedule"],
+      "requirements": ["Per schedule", "Timely delivery"]
+    },
+    "source": {
+      "contract_id": "contract-005",
+      "section_locator": "SOW §5.3",
+      "page_refs": [{"page": 10, "section": "5.3"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.82,
+          "deliverable": 0.88,
+          "category": 0.9
+        },
+        "overall_confidence": 0.87
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "23",
+    "agreement_section": "7.4",
+    "section_title": "Cost Cap Monitoring",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Budget Control",
+    "duties_responsibilities": "Project costs must not exceed cost cap specified in Section 7.1.",
+    "supporting_documents": ["Cost Reports"],
+    "category": "Financial",
+    "frequency": "Monthly",
+    "deliverable": "Cost Cap Report",
+    "actions_notes": "Costs approaching cap. Need to review and optimize spending.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Finance Manager"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": ["Project Controls"],
+    "raci_inform": ["PMO"],
+    "compliance_tracking": "At Risk",
+    "parsed_content": {
+      "extracted_text": "SOW §7.4 Cost Cap Monitoring: Project costs must not exceed cost cap specified in Section 7.1 of this agreement.",
+      "key_terms": ["Cost Cap", "Budget", "Section 7.1"],
+      "references": ["Section 7.1"],
+      "requirements": ["Stay within cost cap", "Monthly monitoring"]
+    },
+    "source": {
+      "contract_id": "contract-005",
+      "section_locator": "SOW §7.4",
+      "page_refs": [{"page": 15, "section": "7.4"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.9,
+          "deliverable": 0.88,
+          "category": 0.96
+        },
+        "overall_confidence": 0.91
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "24",
+    "agreement_section": "8.1",
+    "section_title": "Documentation Requirements",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Project Documentation",
+    "duties_responsibilities": "All project documentation must be maintained and available for review.",
+    "supporting_documents": ["Project Documents"],
+    "category": "Compliance",
+    "frequency": "Ongoing",
+    "deliverable": "Documentation Archive",
+    "actions_notes": "Documentation review completed. All documents current and properly filed.",
+    "open_actions": false,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Document Controller"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": [],
+    "raci_inform": ["PMO"],
+    "compliance_tracking": "Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §8.1 Documentation Requirements: All project documentation must be maintained and available for review at all times.",
+      "key_terms": ["Documentation", "Maintenance", "Review", "Available"],
+      "requirements": ["Maintain documentation", "Available for review"]
+    },
+    "source": {
+      "contract_id": "contract-005",
+      "section_locator": "SOW §8.1",
+      "page_refs": [{"page": 16, "section": "8.1"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.85,
+          "deliverable": 0.9,
+          "category": 0.88
+        },
+        "overall_confidence": 0.88
+      }
+    }
+  },
+  {
+    "ca_tracker_ref": "25",
+    "agreement_section": "10.2",
+    "section_title": "Subcontractor Management",
+    "agreement_or_exhibit_ref": "AGREEMENT",
+    "topic": "Subcontractor Oversight",
+    "duties_responsibilities": "All subcontractors must be pre-approved and meet contract requirements.",
+    "supporting_documents": ["Subcontractor Agreements"],
+    "category": "Compliance",
+    "frequency": "As Needed",
+    "deliverable": "Subcontractor Approval",
+    "actions_notes": "New subcontractor approval pending. Reviewing qualifications.",
+    "open_actions": true,
+    "qisg_owners": [],
+    "xcel_owners": [],
+    "raci_responsible": ["Procurement Manager"],
+    "raci_accountable": ["Project Manager"],
+    "raci_consult": ["Legal"],
+    "raci_inform": ["PMO"],
+    "compliance_tracking": "Compliant",
+    "parsed_content": {
+      "extracted_text": "SOW §10.2 Subcontractor Management: All subcontractors must be pre-approved by Company and meet all contract requirements.",
+      "key_terms": ["Subcontractors", "Pre-approval", "Contract Requirements"],
+      "requirements": ["Pre-approval required", "Meet contract requirements"]
+    },
+    "source": {
+      "contract_id": "contract-005",
+      "section_locator": "SOW §10.2",
+      "page_refs": [{"page": 19, "section": "10.2"}],
+      "paragraph_refs": ["Para 1"],
+      "confidence": {
+        "field_confidences": {
+          "frequency": 0.75,
+          "deliverable": 0.88,
+          "category": 0.9
+        },
+        "overall_confidence": 0.84
+      }
+    }
   }
 ]

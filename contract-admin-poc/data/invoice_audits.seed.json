@@ -1,0 +1,448 @@
+[
+  {
+    "invoice_id": "invoice-003",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate exceeds contract rate",
+        "invoice_value": "$175.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$25.00/hour",
+        "impact": "Total overcharge: $15,000.00"
+      },
+      {
+        "type": "material_cost_discrepancy",
+        "severity": "medium",
+        "description": "Material costs exceed contract allowance",
+        "invoice_value": "$42,750.00",
+        "contract_term": "$35,000.00 (max per invoice)",
+        "contract_section": "Exhibit A §1.3 - Material Costs",
+        "difference": "$7,750.00",
+        "impact": "Material cost cap exceeded"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-005",
+    "discrepancies": [
+      {
+        "type": "payment_term_violation",
+        "severity": "high",
+        "description": "Payment terms not matching contract",
+        "invoice_value": "Net 45 days",
+        "contract_term": "Net 30 days",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "15 days extension",
+        "impact": "Payment terms violation"
+      },
+      {
+        "type": "rate_mismatch",
+        "severity": "medium",
+        "description": "Labor rate higher than contract",
+        "invoice_value": "$160.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$10.00/hour",
+        "impact": "Total overcharge: $4,500.00"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-007",
+    "discrepancies": [
+      {
+        "type": "reporting_discrepancy",
+        "severity": "high",
+        "description": "Missing required progress report",
+        "invoice_value": "No report attached",
+        "contract_term": "Weekly progress report required",
+        "contract_section": "SOW §10.1 - Reporting and Billing",
+        "difference": "Missing report",
+        "impact": "Reporting requirement not met"
+      },
+      {
+        "type": "material_cost_discrepancy",
+        "severity": "medium",
+        "description": "Material costs not properly itemized",
+        "invoice_value": "Lump sum: $25,000.00",
+        "contract_term": "Detailed itemization required",
+        "contract_section": "Exhibit A §1.3 - Material Costs",
+        "difference": "Missing itemization",
+        "impact": "Cannot verify material costs"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-008",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate exceeds maximum allowed",
+        "invoice_value": "$165.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$15.00/hour",
+        "impact": "Total overcharge: $10,500.00"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-011",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate significantly exceeds contract",
+        "invoice_value": "$180.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$30.00/hour",
+        "impact": "Total overcharge: $14,400.00"
+      },
+      {
+        "type": "material_cost_discrepancy",
+        "severity": "medium",
+        "description": "Material costs exceed budget allocation",
+        "invoice_value": "$38,000.00",
+        "contract_term": "$30,000.00 (max per invoice)",
+        "contract_section": "Exhibit A §1.3 - Material Costs",
+        "difference": "$8,000.00",
+        "impact": "Material budget exceeded"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-013",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate above contract maximum",
+        "invoice_value": "$170.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$20.00/hour",
+        "impact": "Total overcharge: $15,000.00"
+      },
+      {
+        "type": "payment_term_violation",
+        "severity": "medium",
+        "description": "Payment terms not as specified",
+        "invoice_value": "Net 45 days",
+        "contract_term": "Net 30 days",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "15 days extension",
+        "impact": "Payment terms violation"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-015",
+    "discrepancies": [
+      {
+        "type": "reporting_discrepancy",
+        "severity": "high",
+        "description": "Progress report missing required sections",
+        "invoice_value": "Incomplete report",
+        "contract_term": "Full progress report with all sections",
+        "contract_section": "SOW §10.1 - Reporting and Billing",
+        "difference": "Missing sections: Safety, QA/QC",
+        "impact": "Reporting requirement not fully met"
+      },
+      {
+        "type": "material_cost_discrepancy",
+        "severity": "medium",
+        "description": "Material costs not aligned with contract",
+        "invoice_value": "$40,000.00",
+        "contract_term": "$35,000.00 (max per invoice)",
+        "contract_section": "Exhibit A §1.3 - Material Costs",
+        "difference": "$5,000.00",
+        "impact": "Material cost cap exceeded"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-017",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate exceeds contract rate",
+        "invoice_value": "$165.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$15.00/hour",
+        "impact": "Total overcharge: $10,500.00"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-019",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "medium",
+        "description": "Labor rate slightly above contract",
+        "invoice_value": "$160.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$10.00/hour",
+        "impact": "Total overcharge: $5,800.00"
+      },
+      {
+        "type": "reporting_discrepancy",
+        "severity": "medium",
+        "description": "Progress report submitted late",
+        "invoice_value": "Report submitted 3 days late",
+        "contract_term": "Weekly report due Friday",
+        "contract_section": "SOW §10.1 - Reporting and Billing",
+        "difference": "3 days delay",
+        "impact": "Reporting deadline violation"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-021",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate exceeds maximum allowed",
+        "invoice_value": "$170.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$20.00/hour",
+        "impact": "Total overcharge: $15,000.00"
+      },
+      {
+        "type": "material_cost_discrepancy",
+        "severity": "medium",
+        "description": "Material costs not properly documented",
+        "invoice_value": "$35,000.00",
+        "contract_term": "Detailed documentation required",
+        "contract_section": "Exhibit A §1.3 - Material Costs",
+        "difference": "Missing documentation",
+        "impact": "Cannot verify material costs"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-023",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate above contract maximum",
+        "invoice_value": "$165.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$15.00/hour",
+        "impact": "Total overcharge: $10,200.00"
+      },
+      {
+        "type": "payment_term_violation",
+        "severity": "low",
+        "description": "Payment terms slightly different",
+        "invoice_value": "Net 35 days",
+        "contract_term": "Net 30 days",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "5 days extension",
+        "impact": "Minor payment terms variation"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-025",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "medium",
+        "description": "Labor rate above contract rate",
+        "invoice_value": "$160.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$10.00/hour",
+        "impact": "Total overcharge: $6,200.00"
+      },
+      {
+        "type": "material_cost_discrepancy",
+        "severity": "medium",
+        "description": "Material costs exceed per-invoice limit",
+        "invoice_value": "$37,000.00",
+        "contract_term": "$35,000.00 (max per invoice)",
+        "contract_section": "Exhibit A §1.3 - Material Costs",
+        "difference": "$2,000.00",
+        "impact": "Material cost cap exceeded"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-027",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate exceeds contract maximum",
+        "invoice_value": "$170.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$20.00/hour",
+        "impact": "Total overcharge: $14,400.00"
+      },
+      {
+        "type": "reporting_discrepancy",
+        "severity": "medium",
+        "description": "Progress report missing cash flow section",
+        "invoice_value": "Report missing cash flow",
+        "contract_term": "Cash flow reports required",
+        "contract_section": "SOW §10.1 - Reporting and Billing",
+        "difference": "Missing cash flow section",
+        "impact": "Reporting requirement not fully met"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-029",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate above contract rate",
+        "invoice_value": "$165.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$15.00/hour",
+        "impact": "Total overcharge: $9,000.00"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-031",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate exceeds maximum allowed",
+        "invoice_value": "$170.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$20.00/hour",
+        "impact": "Total overcharge: $14,000.00"
+      },
+      {
+        "type": "material_cost_discrepancy",
+        "severity": "medium",
+        "description": "Material costs not properly itemized",
+        "invoice_value": "$30,000.00 (lump sum)",
+        "contract_term": "Itemized breakdown required",
+        "contract_section": "Exhibit A §1.3 - Material Costs",
+        "difference": "Missing itemization",
+        "impact": "Cannot verify material costs"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-033",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate exceeds contract rate",
+        "invoice_value": "$165.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$15.00/hour",
+        "impact": "Total overcharge: $9,750.00"
+      },
+      {
+        "type": "payment_term_violation",
+        "severity": "medium",
+        "description": "Payment terms not matching contract",
+        "invoice_value": "Net 45 days",
+        "contract_term": "Net 30 days",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "15 days extension",
+        "impact": "Payment terms violation"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-035",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate above contract maximum",
+        "invoice_value": "$170.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$20.00/hour",
+        "impact": "Total overcharge: $14,600.00"
+      },
+      {
+        "type": "reporting_discrepancy",
+        "severity": "high",
+        "description": "Missing required monthly forecast report",
+        "invoice_value": "No forecast report",
+        "contract_term": "Monthly forecast/accruals/actuals required",
+        "contract_section": "SOW §10.1 - Reporting and Billing",
+        "difference": "Missing forecast report",
+        "impact": "Critical reporting requirement not met"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-037",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "medium",
+        "description": "Labor rate above contract rate",
+        "invoice_value": "$160.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$10.00/hour",
+        "impact": "Total overcharge: $5,900.00"
+      },
+      {
+        "type": "material_cost_discrepancy",
+        "severity": "medium",
+        "description": "Material costs exceed budget allocation",
+        "invoice_value": "$34,000.00",
+        "contract_term": "$30,000.00 (max per invoice)",
+        "contract_section": "Exhibit A §1.3 - Material Costs",
+        "difference": "$4,000.00",
+        "impact": "Material cost cap exceeded"
+      }
+    ]
+  },
+  {
+    "invoice_id": "invoice-039",
+    "discrepancies": [
+      {
+        "type": "rate_mismatch",
+        "severity": "high",
+        "description": "Labor rate exceeds maximum allowed",
+        "invoice_value": "$165.00/hour",
+        "contract_term": "$150.00/hour (max)",
+        "contract_section": "SOW §9.3 - Payment Terms",
+        "difference": "$15.00/hour",
+        "impact": "Total overcharge: $10,200.00"
+      },
+      {
+        "type": "reporting_discrepancy",
+        "severity": "medium",
+        "description": "Progress report submitted with incorrect format",
+        "invoice_value": "Incorrect format",
+        "contract_term": "Mutually agreed upon format required",
+        "contract_section": "SOW §10.1 - Reporting and Billing",
+        "difference": "Format mismatch",
+        "impact": "Reporting format violation"
+      }
+    ]
+  }
+]
+
